@@ -1,0 +1,77 @@
+Variable,Description
+id_employee,Anonymous employee ID
+dt,Date of the observation
+post_covid,"An indicator for the date being after the offices closed on April 6, 2020"
+dt_week,Week of the observation (First day in the week)
+dt_month,Month of the observation (First day in the month)
+dt_hired,Date hired
+dt_first_seen,Date first seen in the data (used when date hired was missing)
+dt_hired_month,Month of the hire date (First day in that month)
+dt_hired_season,Three-month season of the hire date (First day in that season)
+days_in_co,Days between the hire date and current date
+terminated,Indicator for being terminated on that day
+term_fired,Indicator for being fired on that day
+term_quit,Indicator for quitting on that day
+term_quit_personal,Indicator for quitting for a personal reason on that day
+entry_pay_at_location,Numeric value indicating the pay in entry-level customer service jobs in the call center.
+start_remote,String variable for being hired into a remote job or on-site job
+loc_remote,True/False variable for being remote before the offices closed.
+onsite,Indicator for being on-site before the offices closed.
+remote,True/False variable for being remote before the offices closed.
+hire_spot,Anonymized indicator for the office where the worker was hired
+dt_switch_to_remote,Date that the worker switched from on-site to remote work for those who made this transition before the offices were closed for the pandemic. Missing for workers who did not transition to remote work while the offices were open.
+promoted_worker,True/False variable for having been promoted to a senior or specialized customer service role.
+senior,True/False variable for being in a senior customer service role.
+promoted_to_advanced,Indicator for being promoted to a senior or specialized customer service role on that day.
+csr_level,"String variable for being an associate, standard, senior, or specialized customer service worker."
+ever_associate,True/false variable indicating that the worker was ever observed in an entry-level associate role in our data.
+call_type,"String variable for the queue of calls that the worker took calls from that day. We limit to the general pool of associate, standard, or senior customer service calls and exclude specialized calls."
+lag_call_type,String variable for the type of call that the worker handled in the previous day.
+time_zone,String variable indicating the time-zone in which the call was taken. This determines the worker's schedule since workers work 9am to 5pm shifts local time and cover a wider set of hours by being located in different time-zones.
+working_minutes,Numeric variable for the number of minutes that the worker worked on that day
+absent_minutes,"Numeric variable for the number of minutes that the worker was absent on that day, i.e., was not at work or online despite being scheduled to work."
+sch_tot_scheduled_min,Numeric variable for the total number minutes that the worker was scheduled to work on that day.
+sch_call_work_min,Numeric variable for the number of minutes that the worker was scheduled to answer calls on the day and actually at work.
+sch_call_min,Numeric variable for the total number of minutes that the worker was scheduled to answer calls on the day.
+potential_queue_work_time,Potential time to be on the queue of calls. This is more micro scheduling data than the other scheduling logs. We use the sch_call_min to fill in missing values. There is a high correlation across these sources.
+sch_training_min,Numeric variable for the number minutes that the worker was scheduled to be in training on that day.
+sch_90_meeting_n,Numeric variable for the number of hour-long one-on-one meetings that the worker was scheduled for that day. These 90-day meetings plotted out the workers' development paths over the next 90 days.
+sch_team_huddle_min,Numeric variable for the number of minutes in team meetings in that day.
+sch_email_min,Numeric variable for the number of minutes that the worker was scheduled to answer customer emails that day.
+sch_messenger_min,Numeric variable for the number of minutes that the worker was scheduled to answer customer chat messages that day.
+sch_tot_worked_min,Numeric variable for the total number of minutes worked that day based on the scheduling data.
+drr2_count,Numeric variable for the number of calls that the worker handled that day without forwarding to another work.
+drr2_success,Numeric variable for the number of calls that the worker handled that did not result in a callback within two days.
+drr2_avg,"Numeric variable for the share of calls that the worker completed that did not result in a callback within two days (i.e., drr2_success/drr2_count)"
+drr2_success_per_hour,"Numeric variable for the share of calls that the worker completed that did not result in a callback within two days, divided by the hours scheduled to work. Denominator is potential_queue_work_time."
+pct_2day_call_back,"Numeric variable for the percent of calls that the worker completed that did not result in a callback within two days (i.e., 100 x drr2_success/drr2_count)"
+calls_handled,Numeric variable for the total number of calls that the worker answered that day including ones that the worker forwarded to another worker.
+pct_handled,"Numeric variable for the percent of calls that the worker handled themselves without forwarding to another worker (i.e., 100 x drr2_count/calls_handled)"
+csat_avg,Numeric value indicating the average customer service rating for the representative in that day.
+completed_calls_per_sch_hr,Numeric variable for the number of calls completed in an hour that was scheduled to be answering calls. The denominator is potential_queue_work_time.
+not_ready_per_call,"Numeric variable indicating the number of minutes that a worker was logged into the system but was not yet prepared to handle another call, divided by the number of calls they handled. Denominator is calls_handled."
+not_ready_minutes,Numeric variable indicating the number of minutes that a worker was logged into the system but was not yet prepared to handle another call. This is referred to as hold time in the paper.
+active_call_minutes,Numeric variable for the total number of minutes spent on the phone in that day.
+pct_on_phone,"Numeric variable for the percent of the worker's scheduled time to be on the phone that the worker is actually on the phone (i.e., 100 x active_call_minutes/potential_queue_work_time)."
+sh_on_phone,"Numeric variable for the share of the worker's scheduled time to be on the phone that the worker is actually on the phone (i.e., active_call_minutes/potential_queue_work_time)."
+complete_call_avg_duration,Numeric variable for the average time spent on the phone per completed call.
+gender,String variable for identifying as Female or Male
+female,True/False for identifying as female
+b_male,Indicator for identifying as male
+b_female,Indicator for identifying as female
+age,Worker age
+d_father,Indicator for having children and identifying as male. Missing when parental status is unknown.
+d_mother,Indicator for having children and identifying as female. Missing when parental status is unknown.
+caregiver,"Indicator for identifying as a caregiver of a child, eldery person, or disabled person in a survey run by the firm."
+n_kids_at_home,Numeric for the number of kids that the individual had at home. This is available for people who took a survey that we conducted to supplement the firm's caregiving survey.
+child_caregiver,Indicator for identifying as a caregiver of a child in either the survey run by the firm or a supplementary survey that we conducted.
+wfh_room,"String variable with the type of workspace that the individual occupied while working from home (e.g., home office or kitchen). This was asked to non-parents in our survey to reduce the burden of the child-care oriented survey on parents."
+no_dedicated_workspace,"Indicator for having no dedicated workspace at home based on wfh_room being living room, kitchen, or other public space."
+cty_unemployment_rate,County unemployment rate in the month from the local unemployment area statistics (LAUS)
+msa_unemployment_rate,Metropolitan statistical area unemployment rate in the month from the local unemployment area statistics (LAUS)
+msa_csr_mu_hourly_wage,Average hourly wage for customer service workers in that metropolitan statistical area in that year from the occupational employment and wage statistics (OEWS).
+msa_csr_oo_mu_hourly_wage,Average hourly wage for customer service workers and adjacent occupations in that metropolitan statistical area in that year. Adjacent occupations are weighted by the frequency of transitions between those occupations and customer service in the Current Population Survey. Wage data comes from the occupational employment and wage statistics (OEWS).
+msa_csr_oo_non_csr_mu_hourly_wage,"Average hourly wage for adjacent occupations to customer service workers in that metropolitan statistical area in that year, excluding customer service work itself. Adjacent occupations are weighted by the frequency of transitions between those occupations and customer service in the Current Population Survey. Wage data comes from the occupational employment and wage statistics (OEWS)."
+msa_csr_pct_jobs,Percent of the workers in the metropolitan statistical area in that year who worked in customer service jobs. Employment data comes from the occupational employment and wage statistics (OEWS).
+covid_cases_per_10k,Weekly rolling average of COVID-19 cases per 10K people in the county compiled by the New York Times.
+covid_deaths_per_100k,Weekly rolling average of COVID-19 deaths per 100K people in the county compiled by the New York Times.

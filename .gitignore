@@ -1,0 +1,11 @@
+# 忽略那个巨大的数据文件夹
+"Replication_Package_Working_Remotely 25 April 2024/data/"
+
+# 忽略输出结果文件夹
+"Replication_Package_Working_Remotely 25 April 2024/output/"
+
+# 忽略那个 R 语言包压缩文件
+"Replication_Package_Working_Remotely 25 April 2024/stargazer_5.2.3.tar.gz"
+
+# 忽略系统隐藏文件
+.DS_Store
